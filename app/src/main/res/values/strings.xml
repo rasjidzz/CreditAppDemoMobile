@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CreditAppDemo</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="selected_item">Selected item:</string>
+    <string name="add_loan">Add Loan Application:</string>
+
+
+    <string-array name="riwayat_pembayaran">
+        <item>Baik</item>
+        <item>Cukup</item>
+        <item>Jelek</item>
+    </string-array>
+
+    <string-array name="tujuan_cicilan">
+        <item>Modal Kerja</item>
+        <item>Uang Sekolah</item>
+        <item>Bisnis</item>
+    </string-array>
+</resources>
